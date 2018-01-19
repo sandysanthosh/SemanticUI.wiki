@@ -2,6 +2,13 @@ Welcome to the SemanticUI wiki!
 
 https://semantic-ui.com/modules/dropdown.html
 
+https://cdnjs.com/libraries/semantic-ui
+
+### search for CDN:
+
+* semantic.min.css
+* semantic.min.JS
+
 
 `<html>`
     `<head>`
